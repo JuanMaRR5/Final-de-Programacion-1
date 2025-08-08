@@ -1,0 +1,434 @@
+/*Inicio*/
+.i-prin {
+    width: 45rem;
+    margin: 1rem;
+    padding: 0.4rem;
+    margin-bottom: 2rem;
+    border: 5px solid black;
+    background-color: rgb(179, 27, 27);
+}
+
+
+
+
+.frase-imagen{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-size: 1.25rem;
+    gap: 0.3rem;
+}
+
+
+.frase {
+    margin-left: 1.5rem;
+    font-size: 1.4rem;
+}
+
+
+.section {
+     background-color: rgb(207, 207, 207);
+     border-top: 2px solid black ;
+    
+}
+
+.trailer{
+    padding-top: 3rem;
+    margin-left: 4rem;
+}
+
+.trailer h2{
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    text-decoration: underline;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.trailer_celular{
+    display: none;
+}
+
+
+/*Sobre*/
+.img-sinopsis{
+    width: 45rem;
+    padding-left:8rem;
+    
+}
+
+.locaciones-creadores{
+    border-top:2px solid black ;
+    padding: 2rem 2rem;
+}
+
+.locaciones-creadores h2{
+    margin-top: 13.3rem;
+}
+
+.imgS{
+    width: 45rem;
+    padding-left: 4rem;
+    padding-top: 3.5rem;
+}
+
+.imgS-Item{
+    padding-left: 19rem;
+    padding-top: 1rem;
+    font-size: 1.4rem;
+}
+
+.img-audio {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: 3rem;
+}
+
+.img-audio figcaption{
+    background-color: black;
+    height: 5rem;
+    width: 36rem;
+    border-radius: 2%;
+    display: flex;
+    align-items: center;
+}
+
+.img-audio h3{
+    margin-bottom: 8rem;
+    font-size: 2rem;
+    text-decoration: underline;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.img-audio audio{
+    width: 27rem;
+ }
+
+ #locaciones{
+    background-color: rgba(228, 227, 227, 0.534);
+ }
+
+.linea {
+    border: 2px solid black;
+    margin: 1rem 1rem;
+}
+
+.creador{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+}
+
+.imgD{
+    width: 45rem;
+    border-style: inherit;
+    border-radius: 11px;
+}
+
+
+/*Elenco*/
+.elencoP {
+    display: flex;
+    flex-direction: row;
+    gap: 2.2rem;
+    padding-left: 2rem;
+    align-items: center;
+}
+
+.elencoP img{
+    width: 20rem;
+    margin-bottom: 2.8rem;
+    padding: 0.7rem;
+    background-color: rgb(77, 0, 0);
+    border: solid 3px rgb(0, 0, 0);
+}
+
+.drea img{
+    height: 28rem;
+}
+
+.elenco-descripcion{
+     background-color: rgb(238, 238, 238);
+     max-width: 60rem;
+}
+
+.elenco-descripcion h3{
+    font-size: 1.6rem;
+    font-family: 'Courier New', Courier, monospace;
+   
+}
+
+.elenco-descripcion p{
+    margin-top: 1rem;
+    font-size: 1.3rem;
+    
+}
+
+/*Temporadas*/
+.temporadas ul li{
+    font-size: 2rem;
+    padding: 1rem 1rem 1rem 6rem;
+    margin-left: 1rem;
+    margin-bottom: 2.5rem;
+    list-style: none;
+    border: 1px solid black;
+    
+}
+
+.boton_temporadas_celular{
+    display: none;
+}
+
+.T-eventos{
+    margin-left: 3rem;
+    font-size: 2rem;
+}
+
+
+
+
+/*Formulario, imagen Error y de formulario enviado*/
+.errorT{
+    padding-left: 4rem;
+    padding-bottom: 29rem;
+    padding-top: 7rem;
+}
+
+.errorT h1{
+    font-size: 5rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: underline;
+}
+
+.errorT p{
+    font-size: 2rem;
+}
+
+.Formulario-flex{
+    display: flex;
+    flex-direction: row;
+}
+
+.textoF{
+    font-size: 1.7rem;
+    max-width: 90rem;
+    margin-left: 2.6rem;
+    margin-bottom: 2rem;
+}
+
+.form{
+    margin-left: 2.7rem;
+    margin-bottom: 2rem;
+    width: 40rem;
+    background-color: rgb(201, 201, 201);
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.form-item{
+   margin-top: 1rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.form-item input{
+    margin-left: 1rem;
+    margin-top: 0.5rem;
+    width: 16rem;
+}
+
+.form-item label{
+    font-size: 1.3rem;
+}
+.buttonF{
+    margin-left: 6rem;
+    margin-bottom: 3rem;
+    background-color: black;
+    color: white;
+    width: 5rem;
+    height: 2rem;
+    font-size: 1.2rem;
+}
+
+.buttonF:hover{
+    background-color:rgb(179, 27, 27);
+    border: 2px solid black;
+    color: black;
+}
+
+.buttonF:active{
+   border: 2px solid white;
+    font-size: 1.4rem;
+    color: white;
+}
+
+.img-formulario{
+    width: 30rem;
+    margin-left: 10rem;
+}
+
+ .atras{
+   margin-left: 3rem;
+    margin-top: 3rem;
+    margin-bottom: 27rem;
+}
+   
+
+.atras a{
+     font-size: 1.7rem;
+      color: black;
+    text-decoration: none;
+}
+
+
+.atras a:hover{
+    color: rgb(179, 27, 27);
+}
+
+.TituloEnviado{
+    margin-left: 3rem;
+    margin-top: 2rem;
+    font-size: 4rem;
+    background-color: rgb(179, 27, 27);
+    color: white;
+    max-width: 50rem;
+    text-decoration: underline;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+@media (max-width: 650px) {
+    /*Pagina de Inicio*/
+  .i-prin{
+    width: 32rem;
+    margin: 0;
+  }
+
+.frase-imagen{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.2rem;
+    max-width: 36rem;
+    margin-left: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+#trailer{
+    display: none;
+}
+
+.trailer_celular{
+    display: flex;
+    flex-direction: column;
+    margin-left: 2.55rem;
+    margin-bottom: 2rem;
+}
+
+.trailer_celular h2{
+    font-size: 3rem;
+    text-decoration: underline;
+    margin-bottom: 1rem;
+}
+
+.trailer_celular p{
+    font-size: 1.6rem;
+}
+
+.trailer_celular a{
+    color: rgb(184, 28, 28);
+}
+
+
+/*Sobre*/
+.img-audio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 2rem;
+    margin-left: 3rem;
+    max-width: 33rem;
+}
+
+.img-sinopsis{
+    padding-left: 1rem;
+    width: 34rem;
+    margin-bottom: 3rem;
+}
+
+.img-audio figcaption{
+    background-color: black;
+    height: 5rem;
+    width: 33rem;
+    border-radius: 2%;
+    display: flex;
+    align-items: center;
+}
+
+.img-audio h3{
+    margin-bottom: 8rem;
+    margin-left: 1rem
+}
+
+.locaciones-creadores{
+    max-width: 35rem;
+}
+
+.locaciones-creadores h2{
+    margin-top: 3rem;
+}
+
+.imgS{
+    width: 35rem;
+    padding-left: 1rem;
+}
+
+.creador{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.imgD{
+    width: 34rem;
+}
+
+/*Elenco*/
+.elencoP figure img{
+    width: 14rem;
+}
+
+/*Temporadas*/
+.temporadas ul li{
+    font-size: 2.4rem;
+    margin-left: 0.4rem;
+    margin-bottom: 2.9rem;
+    list-style: none;
+    border: 1px solid black;
+}
+
+/*Formulario*/
+.Formulario-flex{
+    flex-direction: column;
+}
+
+.form{
+    max-width: 28rem;
+}
+
+.form-item input{
+    width: 20rem;
+    height: 2.5rem;
+}
+
+.img-formulario{
+    display: none;
+}
+
+}
